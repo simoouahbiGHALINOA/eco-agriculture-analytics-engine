@@ -1,0 +1,23 @@
+name: Pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - ".github/workflows/pages.yml"
+  pull_request:
+    paths:
+      - "docs/**"
+      - ".github/workflows/pages.yml"
+permissions:
+  contents: read
+jobs:
+  validate-site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Validate Pages landing page
+        run: |
+          test -s docs/index.html
+          grep -qi "Eco Agriculture Analytics Engine" docs/index.html
+          grep -qi "seasonal yield" docs/index.html
