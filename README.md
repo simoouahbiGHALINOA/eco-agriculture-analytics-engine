@@ -92,6 +92,23 @@ Review the project configuration and documentation for the required runtime, dep
 
 ---
 
+## Language Metrics
+
+<!-- language-metrics:start -->
+| Language | Equal starter share | Measured source share | Files | File types | Starter |
+|----------|---------------------|-----------------------|-------|------------|---------|
+| 🦀 Rust | 12.5% | 1.3% | 1 | `.rs` | [Open](./starters/rust/README.md) |
+| 🐹 Go | 12.5% | 1.1% | 2 | `.go` | [Open](./starters/go/README.md) |
+| 🐍 Python | 12.5% | 2.6% | 4 | `.py` | [Open](./starters/python/README.md) |
+| 🔷 TypeScript | 12.5% | 34.1% | 18 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
+| ⚡ JavaScript | 12.5% | 29.8% | 8 | `.js, .mjs, .cjs` | [Open](./starters/javascript/README.md) |
+| 🗃️ SQL | 12.5% | 0.9% | 5 | `.sql` | [Open](./starters/sql/README.md) |
+| 🎨 CSS | 12.5% | 29.3% | 6 | `.css` | [Open](./starters/css/README.md) |
+| 🌐 HTML | 12.5% | 0.9% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
+<!-- language-metrics:end -->
+
+---
+
 ## Contributing
 
 Contributions are welcome when they improve correctness, usability, maintainability, documentation, security, or interoperability.
